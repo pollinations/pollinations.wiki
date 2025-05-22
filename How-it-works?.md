@@ -1,6 +1,6 @@
 # Pollinations
 
-Pollinations is an network of generative art.
+Pollinations is an network of generative art that is free & open source.
 
 ## Overview
 
